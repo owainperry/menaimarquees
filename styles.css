@@ -155,18 +155,25 @@ a { color: inherit; }
 .sizes td:last-child { opacity: .7; }
 
 /* ---------- Gallery ---------- */
+/* Wide photos stack in the left column at full width (no cropping);
+   the tall photo fills the right column alongside them. */
 .gallery {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1.28fr 1fr;
   gap: 12px;
   margin-top: 40px;
 }
 .gallery img {
+  grid-column: 1;
   width: 100%;
   height: auto;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
   border-radius: var(--radius);
+}
+.gallery img.tall {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  height: 100%;
+  object-fit: cover;
 }
 
 /* ---------- About ---------- */
@@ -235,5 +242,6 @@ a { color: inherit; }
 }
 @media (max-width: 480px) {
   .gallery { grid-template-columns: 1fr; }
+  .gallery img.tall { grid-column: 1; grid-row: auto; height: auto; }
   .card { padding: 28px; }
 }

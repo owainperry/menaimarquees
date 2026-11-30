@@ -26,8 +26,8 @@ Search `index.html` for `TODO`. Each one marks a placeholder that needs replacin
 ### Replacing the photos
 
 1. Put your photos in `images/`, e.g. `gallery-1.jpg`. Landscape photos about 1200px wide work best.
-2. In `index.html`, change each `src="images/placeholder-1.svg"` to point to your photo, and update its `alt` text to describe what the photo shows.
-3. For the large banner at the top, change `images/hero.svg` in `styles.css` (in the `.hero` rule) to your photo, e.g. `images/hero.jpg`.
+2. In `index.html`, add an `<img>` line to the `gallery` section for each photo (copy an existing one), and update its `alt` text to describe what the photo shows. Resize large phone photos first – around 1400px wide keeps them under ~200KB.
+3. For the large banner at the top, change `images/marquee-sunset.jpg` in `styles.css` (in the `.hero` rule) to another photo. Wide landscape photos work best.
 
 ## Previewing locally
 

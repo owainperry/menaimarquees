@@ -1,12 +1,13 @@
 /* ---------- Theme ---------- */
 :root {
-  --black: #0e0e10;
-  --ink: #1b1b1f;
+  --black: #1e4632;       /* logo deep green – header, dark sections, footer */
+  --ink: #10261b;
   --white: #ffffff;
-  --grey: #6b6b75;
-  --light: #f4f4f6;
-  --accent: #ffcc00;      /* main brand colour – change to restyle the site */
-  --accent-dark: #e6b800;
+  --grey: #5f6f66;
+  --light: #eef4f0;
+  --mid: #315843;         /* logo mid green */
+  --accent: #a9c9b2;      /* logo sage – main brand colour */
+  --accent-dark: #93b89e;
   --radius: 10px;
   --max: 1120px;
 }
@@ -46,7 +47,7 @@ a { color: inherit; }
 }
 .btn:active { transform: translateY(1px); }
 .btn-sm { padding: 9px 16px; font-size: .9rem; }
-.btn-accent { background: var(--accent); color: var(--black); }
+.btn-accent { background: var(--accent); color: var(--ink); }
 .btn-accent:hover { background: var(--accent-dark); }
 .btn-outline { border-color: var(--white); color: var(--white); }
 .btn-outline:hover { background: var(--white); color: var(--black); }
@@ -66,14 +67,8 @@ a { color: inherit; }
   gap: 16px;
   height: 64px;
 }
-.logo {
-  font-weight: 800;
-  font-size: 1.15rem;
-  text-decoration: none;
-  letter-spacing: -.02em;
-  white-space: nowrap;
-}
-.logo span { color: var(--accent); }
+.logo { display: block; flex-shrink: 0; }
+.logo img { height: 52px; width: auto; }
 .nav { display: flex; gap: 24px; }
 .nav a {
   text-decoration: none;
@@ -86,7 +81,7 @@ a { color: inherit; }
 /* ---------- Hero ---------- */
 .hero {
   background:
-    linear-gradient(rgba(14,14,16,.75), rgba(14,14,16,.85)),
+    linear-gradient(rgba(30,70,50,.8), rgba(16,38,27,.9)),
     url("images/hero.svg") center / cover no-repeat;  /* TODO: swap for a real photo, e.g. images/hero.jpg */
   color: var(--white);
   padding: 120px 0 110px;
@@ -111,7 +106,7 @@ a { color: inherit; }
 /* ---------- Sections ---------- */
 .section { padding: 90px 0; }
 .section-dark { background: var(--black); color: var(--white); }
-.section-accent { background: var(--accent); color: var(--black); }
+.section-accent { background: var(--accent); color: var(--ink); }
 .section-title {
   font-size: clamp(2rem, 5vw, 3rem);
   line-height: 1.05;
@@ -133,7 +128,7 @@ a { color: inherit; }
   padding: 36px;
   border-top: 6px solid var(--accent);
 }
-.card-num { font-weight: 800; color: var(--grey); font-size: .9rem; }
+.card-num { font-weight: 800; color: var(--mid); font-size: .9rem; }
 .card h3 { font-size: 1.6rem; letter-spacing: -.02em; margin: 6px 0 12px; }
 .ticks { list-style: none; padding: 0; margin: 20px 0 0; }
 .ticks li { padding-left: 28px; position: relative; margin-bottom: 8px; font-weight: 600; }
@@ -141,7 +136,7 @@ a { color: inherit; }
   content: "✓";
   position: absolute;
   left: 0;
-  color: var(--black);
+  color: var(--ink);
   background: var(--accent);
   width: 20px; height: 20px;
   border-radius: 50%;
@@ -190,7 +185,7 @@ a { color: inherit; }
   padding: 28px;
   transition: border-color .2s, background .2s;
 }
-.contact-item:hover { border-color: var(--accent); background: rgba(255,204,0,.06); }
+.contact-item:hover { border-color: var(--accent); background: rgba(169,201,178,.08); }
 .contact-label {
   display: block;
   text-transform: uppercase;
@@ -211,6 +206,8 @@ a { color: inherit; }
   font-size: .9rem;
   opacity: .95;
 }
+.footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.footer-logo { height: 44px; width: auto; }
 .site-footer p { margin: 0; opacity: .6; }
 
 /* ---------- Floating WhatsApp ---------- */

@@ -1,6 +1,6 @@
-# North Wales Marquees
+# Menai Marquees
 
-A single-page website for North Wales Marquees, built with plain HTML and CSS and hosted on GitHub Pages at **https://northwalesmarquees.co.uk**.
+A single-page website for Menai Marquees, built with plain HTML and CSS and hosted on GitHub Pages at **https://menaimarquees.co.uk**.
 
 ## Files
 
@@ -18,7 +18,7 @@ Search `index.html` for `TODO`. Each one marks a placeholder that needs replacin
 
 - **Phone number:** in `tel:+447714867522` links and the text `07714 867522`.
 - **WhatsApp number:** in `https://wa.me/447714867522`. Use the international format with no `+`, spaces or leading 0 (e.g. `447912345678`).
-- **Email address:** `hello@northwalesmarquees.co.uk`.
+- **Email address:** `hello@menaimarquees.co.uk`.
 - **Marquee sizes:** the table in the "Marquee sizes" section.
 - **Service and about text.**
 - **Business details:** the `LocalBusiness` block near the top of the file, which search engines read.
@@ -44,12 +44,12 @@ then visit http://localhost:8000.
 1. Create a GitHub repository and push these files to the `main` branch.
 2. In the repository, go to **Settings → Pages**.
 3. Under **Build and deployment**, set **Source** to *Deploy from a branch*, **Branch** to `main`, and **Folder** to `/ (root)`.
-4. Under **Custom domain**, enter `northwalesmarquees.co.uk` (the `CNAME` file should fill this in for you).
+4. Under **Custom domain**, enter `menaimarquees.co.uk` (the `CNAME` file should fill this in for you).
 5. Once DNS is working (see below), tick **Enforce HTTPS**.
 
 ## DNS setup (at your domain registrar)
 
-For the main domain `northwalesmarquees.co.uk`, add these four **A** records:
+For the main domain `menaimarquees.co.uk`, add these four **A** records:
 
 ```
 185.199.108.153
